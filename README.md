@@ -1,2 +1,1 @@
-# masklabel.com
-MaskLabel website
+# MaskLabel-support
